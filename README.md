@@ -1,10 +1,10 @@
-![Enterprise frontend, modernised without pausing delivery. 10+ years, 6 engineers led, 40+ engineer program, 5 sectors.](./banner.png)
+![Enterprise frontend, modernised without pausing delivery. 10+ years, 6 engineers led, 46 people in the program, 5 sectors.](./banner.png)
 
 # Maciej Kankowski
 
 Independent frontend tech lead in the Tricity (Gdańsk, Gdynia, Sopot), Poland. For 10+ years I have delivered enterprise web platforms on fixed-scope B2B contracts across HR, logistics, energy, finance and healthcare: technical direction, legacy modernisation to React and Node, and AI-assisted engineering workflows wired into the delivery pipeline.
 
-**Right now:** leading a frontend chapter of six engineers and a designer inside a 40+ engineer program, for a global HR and staffing platform (client under NDA). Five frontend apps on React 19, Vite, TypeScript and Node 22, the four existing ones migrated without pausing feature delivery. A shared component library and a UX process launched, a feature-flag-first monthly release train run as release master, Claude Code rolled out policy first.
+**Right now:** direction for a frontend chapter of six engineers and a designer, in a program of about 46 people building a global HR and staffing platform (client under NDA). Four apps and a shared component library on React 19, Vite, TypeScript and Node 24, migrated without pausing feature work. A UX process launched, the monthly release train run as release master with one release model the program adopted, and one Claude Code workflow for developers, testers and analysts, rolled out policy first.
 
 **Where I am usually called in**
 
