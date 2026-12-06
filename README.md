@@ -17,8 +17,6 @@ Independent frontend tech lead in the Tricity (Gdańsk, Gdynia, Sopot), Poland. 
 
 **Credentials:** [Claude Partner Badge – Claude Code](https://www.credly.com/badges/559dd13b-7dc9-4184-946f-346d68a0373c) · [Claude Code in Action](https://verify.skilljar.com/c/uyy2yni7bkri) · [3 × AWS Partner](https://www.credly.com/users/maciej-kankowski)
 
-Client work lives in private repositories. What is public here is teaching material from training and mentoring programmes: [front.jit](https://github.com/mackankowski/front.jit), [frontend-guidelines](https://github.com/mackankowski/frontend-guidelines), [frontend-bootcamp](https://github.com/mackankowski/frontend-bootcamp). Side projects from 2017–2019 are archived.
-
 [maciej.kankowski.pl](https://maciej.kankowski.pl/) · [LinkedIn](https://www.linkedin.com/in/mackankowski/) · [Credly](https://www.credly.com/users/maciej-kankowski) · [CV (PDF)](https://maciej.kankowski.pl/Maciej_Kankowski_CV.pdf) · [Contact](https://maciej.kankowski.pl/#contact)
 
 Run a small business? My studio, [mackan studio](https://github.com/mackan-pl), does websites, apps and social media for small firms: [studio.mackan.pl](https://studio.mackan.pl/en/)
