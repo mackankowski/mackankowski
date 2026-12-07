@@ -19,4 +19,4 @@ Independent frontend tech lead in the Tricity (Gdańsk, Gdynia, Sopot), Poland. 
 
 [maciej.kankowski.pl](https://maciej.kankowski.pl/) · [LinkedIn](https://www.linkedin.com/in/mackankowski/) · [Credly](https://www.credly.com/users/maciej-kankowski) · [CV (PDF)](https://maciej.kankowski.pl/Maciej_Kankowski_CV.pdf) · [Contact](https://maciej.kankowski.pl/#contact)
 
-Run a small business? My studio, [mackan studio](https://github.com/mackan-pl), does websites, apps and social media for small firms: [studio.mackan.pl](https://studio.mackan.pl/en/)
+Run a small business? My studio, [mackan studio](https://github.com/mackanstudio), does websites, apps and social media for small firms: [studio.mackan.pl](https://studio.mackan.pl/en/)
